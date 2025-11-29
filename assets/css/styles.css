@@ -1,0 +1,177 @@
+/* Principales */
+body {
+    font-family: 'Montserrat';
+}
+
+nav {
+    background-color: #858048;
+}
+
+nav img {
+    width: 80%;
+}
+
+header {
+    background-color: #a69b92;
+}
+
+p {
+    color: #2F2413;
+    font-size: 16px;
+}
+
+/* navegación */
+.nav-link:hover, .navbar-brand:hover {
+    color: #a69b92;
+}
+
+.navbar-brand, .nav-link {
+    color: #fff;
+    font-size: 14px;
+}
+
+/* Quienes somos */
+#nosotros h1, #nosotros h3, #nosotros p {
+    color: #fff;
+}
+
+#nosotros img {
+    width: 100%;
+}
+
+#nosotros h1 {
+    font-size: 46px;
+}
+
+/* Servicios */
+#servicios h4 {
+    color: #932f15;
+    font-family: 'Poppins';
+    font-size: 24px;
+}
+
+
+/* Testimonios */
+#testimonios {
+    text-align: center;
+    background-color: #a69b92;
+    font-family: 'Poppins';
+}
+
+#testimonios h4, #testimonios h5 {
+    font-size: 16px;
+}
+
+#testimonios h4 {
+    color: #932f15;
+}
+
+#testimonios h5 {
+    color: #fff;
+}
+
+#testimonios p {
+    font-style: italic;
+}
+
+/* Footer */
+footer {
+    background-color: #a69b92;
+    padding: 10px;
+    font-size: 14px;
+}
+
+footer ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+footer ul li a, footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer h5 {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px 0 0 0;
+    color: #fff;
+}
+
+footer li {
+    color: #222;
+}
+
+footer i {
+    color: #932f15;
+}
+
+.copy {
+    background-color: #858048;
+    padding: 5px;
+    text-align: center;
+}
+.copy a {
+    text-decoration: none;
+    text-align: center;
+    color: #fff;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+/* Contacto - Agendamiento */
+#solicitar {
+    max-width: 60%; 
+    margin: 0 auto;   
+    padding: 20px; 
+}
+
+#solicitar h2 {
+    color: #932f15;
+}
+
+#solicitar h4 {
+    color: #932f15;
+}
+
+#solicitar label {
+    color: #858048;
+}
+
+#solicitar input, #solicitar select, #solicitar textarea {
+    width: 100%;
+    border:  1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+#solicitar button {
+    width: 96%;
+    margin: 0 auto;
+    border-radius: 100px;
+    padding: 10px;
+    border: none;
+    background-color: #932f15;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#solicitar button:hover {
+    background-color: #858048;
+}
+
+#solicitar a {
+    color: #858048;   
+}
+
+@media (max-width: 767px) {
+    nav img {
+    display: none;
+}
+
+    #solicitar {
+        max-width: 100%;
+    }
+}
